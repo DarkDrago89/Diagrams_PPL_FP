@@ -9,6 +9,7 @@
 - Penomoran message berurutan di setiap diagram
 - `->` untuk panggilan, `-->` untuk balasan (reply)
 - Guard condition dalam kurung siku `[...]`
+- Seluruh diagram diberi `mainframe UC..: Nama Use Case` sehingga muncul border di sisi terluar dengan nama use case pada label pentagon/trapesium di pojok kiri atas (notasi standar sequence diagram, sesuai dukungan resmi PlantUML untuk frame pada sequence diagram)
 
 ---
 
@@ -17,7 +18,7 @@
 ```plantuml
 @startuml UC01_Melakukan_Registrasi
 
-title UC01: Melakukan Registrasi
+mainframe UC01: Melakukan Registrasi
 
 actor CalonPengguna
 
@@ -64,7 +65,7 @@ end
 ```plantuml
 @startuml UC02_Mengelola_Profil_Diri
 
-title UC02: Mengelola Profil Diri
+mainframe UC02: Mengelola Profil Diri
 
 actor Pengguna
 
@@ -111,7 +112,7 @@ end
 ```plantuml
 @startuml UC03_Melakukan_Pemesanan
 
-title UC03: Melakukan Pemesanan
+mainframe UC03: Melakukan Pemesanan
 
 actor PenggunaJasa as Aktor
 
@@ -156,7 +157,7 @@ end
 ```plantuml
 @startuml UC03.1_Memilih_Layanan
 
-title UC03.1: Memilih Layanan yang Diinginkan
+mainframe UC03.1: Memilih Layanan yang Diinginkan
 
 actor PenggunaJasa as Aktor
 
@@ -183,7 +184,7 @@ Aktor -> PemesananUI : 6 pilihLayanan(layanan)
 ```plantuml
 @startuml UC03.2_Memilih_Jenis_Ruangan
 
-title UC03.2: Memilih Jenis Ruangan
+mainframe UC03.2: Memilih Jenis Ruangan
 
 actor PenggunaJasa as Aktor
 
@@ -210,7 +211,7 @@ Aktor -> PemesananUI : 6 pilihRuangan(ruangan)
 ```plantuml
 @startuml UC03.3_Memilih_Waktu_Pembersihan
 
-title UC03.3: Memilih Waktu Pembersihan
+mainframe UC03.3: Memilih Waktu Pembersihan
 
 actor PenggunaJasa as Aktor
 
@@ -234,7 +235,7 @@ PemesananController --> PemesananUI : 4 dataWaktuDiterima
 ```plantuml
 @startuml UC04_Melakukan_Pembayaran
 
-title UC04: Melakukan Pembayaran
+mainframe UC04: Melakukan Pembayaran
 
 actor PenggunaJasa as Aktor
 
@@ -292,7 +293,7 @@ end
 ```plantuml
 @startuml UC05_Melihat_Status_Order
 
-title UC05: Melihat Status Order
+mainframe UC05: Melihat Status Order
 
 actor PenggunaJasa as Aktor
 
@@ -334,7 +335,7 @@ end
 ```plantuml
 @startuml UC06_Melakukan_Komunikasi
 
-title UC06: Melakukan Komunikasi
+mainframe UC06: Melakukan Komunikasi
 
 actor PenggunaJasa as PenggunaJasa
 actor MitraCleaner as MitraCleaner
@@ -386,7 +387,7 @@ end
 ```plantuml
 @startuml UC07_Melihat_Riwayat_Order
 
-title UC07: Melihat Riwayat Order
+mainframe UC07: Melihat Riwayat Order
 
 actor PenggunaJasa as Aktor
 
@@ -425,7 +426,7 @@ end
 ```plantuml
 @startuml UC08_Memberikan_Ulasan
 
-title UC08: Memberikan Ulasan
+mainframe UC08: Memberikan Ulasan
 
 actor PenggunaJasa as Aktor
 
@@ -474,7 +475,7 @@ end
 ```plantuml
 @startuml UC09_Verifikasi_Berkas
 
-title UC09: Melakukan Verifikasi Berkas
+mainframe UC09: Melakukan Verifikasi Berkas
 
 actor MitraCleaner as Aktor
 
@@ -515,7 +516,7 @@ end
 ```plantuml
 @startuml UC10_Verifikasi_Pesanan_Baru
 
-title UC10: Melakukan Verifikasi Pesanan Baru
+mainframe UC10: Melakukan Verifikasi Pesanan Baru
 
 actor MitraCleaner as Aktor
 
@@ -573,7 +574,7 @@ end
 ```plantuml
 @startuml UC11_Perbarui_Status_Pengerjaan
 
-title UC11: Memperbarui Status Pengerjaan Jasa
+mainframe UC11: Memperbarui Status Pengerjaan Jasa
 
 actor MitraCleaner as Aktor
 
@@ -623,7 +624,7 @@ end
 ```plantuml
 @startuml UC12_Riwayat_Pengerjaan
 
-title UC12: Melihat Riwayat Pengerjaan Jasa
+mainframe UC12: Melihat Riwayat Pengerjaan Jasa
 
 actor MitraCleaner as Aktor
 
@@ -665,7 +666,7 @@ end
 ```plantuml
 @startuml UC13_Melihat_Total_Penghasilan
 
-title UC13: Melihat Total Penghasilan
+mainframe UC13: Melihat Total Penghasilan
 
 actor MitraCleaner as Aktor
 
@@ -703,7 +704,7 @@ end
 ```plantuml
 @startuml UC13.1_Cetak_Laporan_Penghasilan
 
-title UC13.1: Mencetak Laporan Penghasilan
+mainframe UC13.1: Mencetak Laporan Penghasilan
 
 actor MitraCleaner as Aktor
 
@@ -752,7 +753,7 @@ end
 ```plantuml
 @startuml UC14_Mengelola_Data_Pengguna
 
-title UC14: Mengelola Data Pengguna
+mainframe UC14: Mengelola Data Pengguna
 
 actor Admin
 
@@ -818,7 +819,7 @@ end
 ```plantuml
 @startuml UC15_Verifikasi_Berkas_Mitra
 
-title UC15: Melakukan Verifikasi Berkas Mitra Cleaner
+mainframe UC15: Melakukan Verifikasi Berkas Mitra Cleaner
 
 actor Admin
 
@@ -887,7 +888,7 @@ end
 ```plantuml
 @startuml UC16_Mengelola_Paket_Layanan
 
-title UC16: Mengelola Paket Layanan
+mainframe UC16: Mengelola Paket Layanan
 
 actor Admin
 
@@ -944,7 +945,7 @@ end
 ```plantuml
 @startuml UC17_Melihat_Transaksi
 
-title UC17: Melihat Transaksi Seluruh Pengguna
+mainframe UC17: Melihat Transaksi Seluruh Pengguna
 
 actor Admin
 
